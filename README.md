@@ -150,6 +150,7 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 130 | 1356 | Sort Integers by The Number of 1 Bits | Bit Manipulation / Sorting | O(n log n) | O(log n) |
 | 131 | 59 | Spiral Matrix II | Arrays / Matrix | O(n²) | O(1) |
 | 132 | 216 | Combination Sum III | Recursion / Backtracking | O(2⁹) | O(k) |
+| 133 | 36 | Valid Sudoku | Arrays / Hashing | O(1) | O(1) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
