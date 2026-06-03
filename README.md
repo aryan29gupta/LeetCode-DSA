@@ -151,6 +151,7 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 131 | 59 | Spiral Matrix II | Arrays / Matrix | O(n²) | O(1) |
 | 132 | 216 | Combination Sum III | Recursion / Backtracking | O(2⁹) | O(k) |
 | 133 | 36 | Valid Sudoku | Arrays / Hashing | O(1) | O(1) |
+| 134 | 77 | Combinations | Recursion / Backtracking | O(C(n,k) × k) | O(k) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
