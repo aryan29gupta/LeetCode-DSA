@@ -152,6 +152,9 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 132 | 216 | Combination Sum III | Recursion / Backtracking | O(2⁹) | O(k) |
 | 133 | 36 | Valid Sudoku | Arrays / Hashing | O(1) | O(1) |
 | 134 | 77 | Combinations | Recursion / Backtracking | O(C(n,k) × k) | O(k) |
+| 135 | 47 | Permutations II | Recursion / Backtracking | O(n × n!) | O(n) |
+| 136 | 225 | Implement Stack using Queues | Stack / Queue | O(n) push, O(1) pop/top | O(n) |
+| 137 | 232 | Implement Queue using Stacks | Queue / Stack | O(1) amortized | O(n) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
