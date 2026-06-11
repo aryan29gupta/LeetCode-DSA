@@ -155,6 +155,7 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 135 | 47 | Permutations II | Recursion / Backtracking | O(n × n!) | O(n) |
 | 136 | 225 | Implement Stack using Queues | Stack / Queue | O(n) push, O(1) pop/top | O(n) |
 | 137 | 232 | Implement Queue using Stacks | Queue / Stack | O(1) amortized | O(n) |
+| 138 | 155 | Min Stack | Stack / Design | O(1) | O(n) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
