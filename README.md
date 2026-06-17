@@ -159,6 +159,7 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 139 | 496 | Next Greater Element I | Stack / Monotonic Stack | O(n + m) | O(n) |
 | 140 | 682 | Baseball Game | Stack | O(n) | O(n) |
 | 141 | 907 | Sum of Subarray Minimums | Stack / Monotonic Stack | O(n) | O(n) |
+| 142 | 503 | Next Greater Element II | Stack / Monotonic Stack | O(n) | O(n) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
