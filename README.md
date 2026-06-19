@@ -161,6 +161,8 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 141 | 907 | Sum of Subarray Minimums | Stack / Monotonic Stack | O(n) | O(n) |
 | 142 | 503 | Next Greater Element II | Stack / Monotonic Stack | O(n) | O(n) |
 | 143 | 2104 | Sum of Subarray Ranges | Stack / Monotonic Stack | O(n) | O(n) |
+| 144 | 735 | Asteroid Collision | Stack | O(n) | O(n) |
+| 145 | 402 | Remove K Digits | Stack / Greedy | O(n) | O(n) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
