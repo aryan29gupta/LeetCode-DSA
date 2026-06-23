@@ -163,6 +163,7 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 143 | 2104 | Sum of Subarray Ranges | Stack / Monotonic Stack | O(n) | O(n) |
 | 144 | 735 | Asteroid Collision | Stack | O(n) | O(n) |
 | 145 | 402 | Remove K Digits | Stack / Greedy | O(n) | O(n) |
+| 146 | 1004 | Max Consecutive Ones III | Sliding Window / Two Pointers | O(n) | O(1) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
