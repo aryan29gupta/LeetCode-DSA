@@ -164,6 +164,12 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 144 | 735 | Asteroid Collision | Stack | O(n) | O(n) |
 | 145 | 402 | Remove K Digits | Stack / Greedy | O(n) | O(n) |
 | 146 | 1004 | Max Consecutive Ones III | Sliding Window / Two Pointers | O(n) | O(1) |
+| 147 | 1423 | Maximum Points You Can Obtain from Cards | Arrays / Sliding Window | O(n) | O(1) |
+| 148 | 1358 | Number of Substrings Containing All Three Characters | Strings / Sliding Window | O(n) | O(1) |
+| 149 | 1248 | Count Number of Nice Subarrays | Arrays / Sliding Window | O(n) | O(n) |
+| 150 | 930 | Binary Subarrays With Sum | Arrays / Prefix Sum / Hashing | O(n) | O(n) |
+| 151 | 904 | Fruit Into Baskets | Arrays / Sliding Window | O(n) | O(n) |
+| 152 | 424 | Longest Repeating Character Replacement | Strings / Sliding Window | O(n) | O(1) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
@@ -189,7 +195,7 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
   - Recursion
   - Linked List
   - Stack & Queue
-  - Trees & Graphs (later)
+  - Trees & Graphs 
 
 ---
 
@@ -204,7 +210,7 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 ## 📅 Progress
 - Started: January 2026
 - Current Focus: Basics & Prefix Sum
-- Problems Solved: 120+
+- Problems Solved: 150+
 
 ---
 
