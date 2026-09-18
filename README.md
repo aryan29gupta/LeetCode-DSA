@@ -170,6 +170,10 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 150 | 930 | Binary Subarrays With Sum | Arrays / Prefix Sum / Hashing | O(n) | O(n) |
 | 151 | 904 | Fruit Into Baskets | Arrays / Sliding Window | O(n) | O(n) |
 | 152 | 424 | Longest Repeating Character Replacement | Strings / Sliding Window | O(n) | O(1) |
+| 153 | 76 | Minimum Window Substring | Strings / Sliding Window | O(n) | O(n) |
+| 154 | 992 | Subarrays with K Different Integers | Arrays / Sliding Window / Hashing | O(n) | O(n) |
+| 155 | 455 | Assign Cookies | Greedy / Sorting | O(n log n) | O(1) |
+| 156 | 860 | Lemonade Change | Greedy | O(n) | O(1) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
