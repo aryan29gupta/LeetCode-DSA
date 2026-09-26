@@ -175,6 +175,8 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 155 | 455 | Assign Cookies | Greedy / Sorting | O(n log n) | O(1) |
 | 156 | 860 | Lemonade Change | Greedy | O(n) | O(1) |
 | 157 | 678 | Valid Parenthesis String | Strings / Greedy | O(n) | O(1) |
+| 158 | 55 | Jump Game | Arrays / Greedy | O(n) | O(1) |
+| 159 | 45 | Jump Game II | Arrays / Greedy | O(n) | O(1) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
