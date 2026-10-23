@@ -181,6 +181,11 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 161 | 57 | Insert Interval | Arrays | O(n) | O(n) |
 | 162 | 435 | Non-overlapping Intervals | Arrays / Greedy / Sorting | O(n log n) | O(1) |
 | 163 | 135 | Candy | Arrays / Greedy | O(n) | O(n) |
+| 164 | 94 | Binary Tree Inorder Traversal | Binary Tree / DFS | O(n) | O(h) |
+| 165 | 144 | Binary Tree Preorder Traversal | Binary Tree / DFS | O(n) | O(h) |
+| 166 | 145 | Binary Tree Postorder Traversal | Binary Tree / DFS | O(n) | O(h) |
+| 167 | 102 | Binary Tree Level Order Traversal | Binary Tree / BFS | O(n) | O(n) |
+| 168 | 104 | Maximum Depth of Binary Tree | Binary Tree / DFS | O(n) | O(h) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
