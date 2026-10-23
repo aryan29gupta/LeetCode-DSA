@@ -177,6 +177,10 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 157 | 678 | Valid Parenthesis String | Strings / Greedy | O(n) | O(1) |
 | 158 | 55 | Jump Game | Arrays / Greedy | O(n) | O(1) |
 | 159 | 45 | Jump Game II | Arrays / Greedy | O(n) | O(1) |
+| 160 | 56 | Merge Intervals | Arrays / Sorting | O(n log n) | O(n) |
+| 161 | 57 | Insert Interval | Arrays | O(n) | O(n) |
+| 162 | 435 | Non-overlapping Intervals | Arrays / Greedy / Sorting | O(n log n) | O(1) |
+| 163 | 135 | Candy | Arrays / Greedy | O(n) | O(n) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
