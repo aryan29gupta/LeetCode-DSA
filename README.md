@@ -189,6 +189,7 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 169 | 100 | Same Tree | Binary Tree / DFS | O(n) | O(h) |
 | 170 | 110 | Balanced Binary Tree | Binary Tree / DFS | O(n) | O(h) |
 | 171 | 543 | Diameter of Binary Tree | Binary Tree / DFS | O(n) | O(h) |
+| 172 | 101 | Symmetric Tree | Binary Tree / DFS | O(n) | O(h) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
