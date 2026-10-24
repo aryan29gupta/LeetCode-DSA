@@ -186,6 +186,9 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 166 | 145 | Binary Tree Postorder Traversal | Binary Tree / DFS | O(n) | O(h) |
 | 167 | 102 | Binary Tree Level Order Traversal | Binary Tree / BFS | O(n) | O(n) |
 | 168 | 104 | Maximum Depth of Binary Tree | Binary Tree / DFS | O(n) | O(h) |
+| 169 | 100 | Same Tree | Binary Tree / DFS | O(n) | O(h) |
+| 170 | 110 | Balanced Binary Tree | Binary Tree / DFS | O(n) | O(h) |
+| 171 | 543 | Diameter of Binary Tree | Binary Tree / DFS | O(n) | O(h) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
