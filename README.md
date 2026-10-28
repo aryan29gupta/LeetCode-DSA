@@ -190,6 +190,7 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 170 | 110 | Balanced Binary Tree | Binary Tree / DFS | O(n) | O(h) |
 | 171 | 543 | Diameter of Binary Tree | Binary Tree / DFS | O(n) | O(h) |
 | 172 | 101 | Symmetric Tree | Binary Tree / DFS | O(n) | O(h) |
+| 173 | 103 | Binary Tree Zigzag Level Order Traversal | Binary Tree / BFS | O(n) | O(n) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
