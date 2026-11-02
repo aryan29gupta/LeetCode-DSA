@@ -191,6 +191,9 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 171 | 543 | Diameter of Binary Tree | Binary Tree / DFS | O(n) | O(h) |
 | 172 | 101 | Symmetric Tree | Binary Tree / DFS | O(n) | O(h) |
 | 173 | 103 | Binary Tree Zigzag Level Order Traversal | Binary Tree / BFS | O(n) | O(n) |
+| 174 | 199 | Binary Tree Right Side View | Binary Tree / BFS | O(n) | O(n) |
+| 175 | 124 | Binary Tree Maximum Path Sum | Binary Tree / DFS | O(n) | O(h) |
+| 176 | 987 | Vertical Order Traversal of a Binary Tree | Binary Tree / BFS / Sorting | O(n log n) | O(n) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
