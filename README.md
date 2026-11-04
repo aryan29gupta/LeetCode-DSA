@@ -194,6 +194,8 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 174 | 199 | Binary Tree Right Side View | Binary Tree / BFS | O(n) | O(n) |
 | 175 | 124 | Binary Tree Maximum Path Sum | Binary Tree / DFS | O(n) | O(h) |
 | 176 | 987 | Vertical Order Traversal of a Binary Tree | Binary Tree / BFS / Sorting | O(n log n) | O(n) |
+| 177 | 236 | Lowest Common Ancestor of a Binary Tree | Binary Tree / DFS | O(n) | O(h) |
+| 178 | 662 | Maximum Width of Binary Tree | Binary Tree / BFS | O(n) | O(n) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
