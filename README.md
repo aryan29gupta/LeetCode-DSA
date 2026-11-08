@@ -196,6 +196,7 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 176 | 987 | Vertical Order Traversal of a Binary Tree | Binary Tree / BFS / Sorting | O(n log n) | O(n) |
 | 177 | 236 | Lowest Common Ancestor of a Binary Tree | Binary Tree / DFS | O(n) | O(h) |
 | 178 | 662 | Maximum Width of Binary Tree | Binary Tree / BFS | O(n) | O(n) |
+| 179 | 863 | All Nodes Distance K in Binary Tree | Binary Tree / BFS / DFS | O(n) | O(n) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
