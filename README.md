@@ -197,6 +197,8 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 177 | 236 | Lowest Common Ancestor of a Binary Tree | Binary Tree / DFS | O(n) | O(h) |
 | 178 | 662 | Maximum Width of Binary Tree | Binary Tree / BFS | O(n) | O(n) |
 | 179 | 863 | All Nodes Distance K in Binary Tree | Binary Tree / BFS / DFS | O(n) | O(n) |
+| 180 | 222 | Count Complete Tree Nodes | Binary Tree / Binary Search | O(log² n) | O(log n) |
+| 181 | 114 | Flatten Binary Tree to Linked List | Binary Tree / DFS | O(n) | O(h) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
