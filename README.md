@@ -199,6 +199,8 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 179 | 863 | All Nodes Distance K in Binary Tree | Binary Tree / BFS / DFS | O(n) | O(n) |
 | 180 | 222 | Count Complete Tree Nodes | Binary Tree / Binary Search | O(log² n) | O(log n) |
 | 181 | 114 | Flatten Binary Tree to Linked List | Binary Tree / DFS | O(n) | O(h) |
+| 182 | 105 | Construct Binary Tree from Preorder and Inorder Traversal | Binary Tree / DFS | O(n) | O(n) |
+| 183 | 106 | Construct Binary Tree from Inorder and Postorder Traversal | Binary Tree / DFS | O(n) | O(n) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
