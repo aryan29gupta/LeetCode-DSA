@@ -201,6 +201,7 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 181 | 114 | Flatten Binary Tree to Linked List | Binary Tree / DFS | O(n) | O(h) |
 | 182 | 105 | Construct Binary Tree from Preorder and Inorder Traversal | Binary Tree / DFS | O(n) | O(n) |
 | 183 | 106 | Construct Binary Tree from Inorder and Postorder Traversal | Binary Tree / DFS | O(n) | O(n) |
+| 184 | 297 | Serialize and Deserialize Binary Tree | Binary Tree / BFS / Design | O(n) | O(n) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
@@ -240,8 +241,8 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 
 ## 📅 Progress
 - Started: January 2026
-- Current Focus: Basics & Prefix Sum
-- Problems Solved: 150+
+- Current Focus: Binary Trees & algorithms
+- Problems Solved: 180+
 
 ---
 
