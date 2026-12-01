@@ -202,6 +202,8 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 182 | 105 | Construct Binary Tree from Preorder and Inorder Traversal | Binary Tree / DFS | O(n) | O(n) |
 | 183 | 106 | Construct Binary Tree from Inorder and Postorder Traversal | Binary Tree / DFS | O(n) | O(n) |
 | 184 | 297 | Serialize and Deserialize Binary Tree | Binary Tree / BFS / Design | O(n) | O(n) |
+| 185 | 700 | Search in a Binary Search Tree | Binary Tree / BST | O(h) | O(h) |
+| 186 | 701 | Insert into a Binary Search Tree | Binary Tree / BST | O(h) | O(h) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
