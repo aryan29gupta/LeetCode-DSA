@@ -204,6 +204,7 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 184 | 297 | Serialize and Deserialize Binary Tree | Binary Tree / BFS / Design | O(n) | O(n) |
 | 185 | 700 | Search in a Binary Search Tree | Binary Tree / BST | O(h) | O(h) |
 | 186 | 701 | Insert into a Binary Search Tree | Binary Tree / BST | O(h) | O(h) |
+| 187 | 450 | Delete Node in a BST | Binary Tree / BST | O(h) | O(h) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
