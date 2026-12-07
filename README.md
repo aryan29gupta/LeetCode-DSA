@@ -207,6 +207,8 @@ All solutions are written with a focus on **clear logic, clean code, and strong 
 | 187 | 450 | Delete Node in a BST | Binary Tree / BST | O(h) | O(h) |
 | 188 | 230 | Kth Smallest Element in a BST | Binary Tree / BST / Inorder Traversal | O(h + k) | O(h) |
 | 189 | 98 | Validate Binary Search Tree | Binary Tree / BST / DFS | O(n) | O(h) |
+| 190 | 235 | Lowest Common Ancestor of a Binary Search Tree | Binary Tree / BST | O(h) | O(1) |
+| 191 | 1008 | Construct Binary Search Tree from Preorder Traversal | Binary Tree / BST / Recursion | O(n) | O(h) |
 
 > ✅ Table will be updated regularly as I solve more problems.
 ---
